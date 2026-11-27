@@ -11,12 +11,17 @@ const { start, ROOT } = require('./serve');
 
 const PAGES = [
   '/',
+  '/projects/crm-testing-suite.html',
   '/projects/playwright-e2e-framework.html',
-  '/projects/manual-testing-case-study.html',
+  '/projects/selenium-pytest-framework.html',
+  '/projects/bdd-playwright-cucumber.html',
+  '/projects/mobile-testing-appium.html',
   '/projects/api-testing-postman.html',
   '/projects/sql-data-validation.html',
-  '/projects/selenium-pytest-framework.html',
-  '/projects/ai-assisted-test-design.html',
+  '/projects/manual-testing-case-study.html',
+  '/projects/qa-playbook.html',
+  '/projects/testing-with-generative-ai.html',
+  '/projects/conversational-ai-testing.html',
   '/404.html',
 ];
 // Requests allowed to fail: the owner's photo is added later; until then the page shows initials.
