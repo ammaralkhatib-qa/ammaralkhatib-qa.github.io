@@ -1,8 +1,8 @@
-# 3mmario.github.io
+# ammaralkhatib-qa.github.io
 
-[![Site checks](https://github.com/3mmario/3mmario.github.io/actions/workflows/site-checks.yml/badge.svg)](https://github.com/3mmario/3mmario.github.io/actions/workflows/site-checks.yml)
+[![Site checks](https://github.com/ammaralkhatib-qa/ammaralkhatib-qa.github.io/actions/workflows/site-checks.yml/badge.svg)](https://github.com/ammaralkhatib-qa/ammaralkhatib-qa.github.io/actions/workflows/site-checks.yml)
 
-Personal portfolio of **Ammar Alkhatib**, Software Test Engineer · Software Quality Assurance in Amman, Jordan: **[3mmario.github.io](https://3mmario.github.io)**
+Personal portfolio of **Ammar Alkhatib**, Software Test Engineer · Software Quality Assurance in Amman, Jordan: **[ammaralkhatib-qa.github.io](https://ammaralkhatib-qa.github.io)**
 
 It covers who I am, my skills and experience, and eleven testing projects (CRM testing first, then automation, API and data, manual and process, AI and chatbots, plus a live quality-status grid of every repo's GitHub Actions badge), each with a short case study (problem, approach, what I built, results, what I learned) and a link to its source.
 

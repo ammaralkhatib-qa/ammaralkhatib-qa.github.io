@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://3mmario.github.io/sitemap.xml
+Sitemap: https://ammaralkhatib-qa.github.io/sitemap.xml
