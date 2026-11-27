@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://3mmario.github.io/</loc><lastmod>2026-11-27</lastmod><priority>1.0</priority></url>
+  <url><loc>https://3mmario.github.io/projects/playwright-e2e-framework.html</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://3mmario.github.io/projects/manual-testing-case-study.html</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://3mmario.github.io/projects/api-testing-postman.html</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://3mmario.github.io/projects/sql-data-validation.html</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://3mmario.github.io/projects/selenium-pytest-framework.html</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://3mmario.github.io/projects/ai-assisted-test-design.html</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+</urlset>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SQL data validation suite · Ammar Alkhatib</title>
+  <meta name="description" content="Nineteen SQL checks that validate a synthetic subscription-billing database for integrity, reconciliation, business rules and data quality, with tests that prove each check catches exactly the defects it should.">
+  <meta name="author" content="Ammar Alkhatib">
+  <link rel="canonical" href="https://3mmario.github.io/projects/sql-data-validation.html">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0e13" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ammar Alkhatib">
+  <meta property="og:title" content="SQL data validation suite · Ammar Alkhatib">
+  <meta property="og:description" content="Nineteen SQL checks that validate a synthetic subscription-billing database for integrity, reconciliation, business rules and data quality, with tests that prove each check catches exactly the defects it should.">
+  <meta property="og:url" content="https://3mmario.github.io/projects/sql-data-validation.html">
+  <meta property="og:image" content="https://3mmario.github.io/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SQL data validation suite · Ammar Alkhatib">
+  <meta name="twitter:description" content="Nineteen SQL checks that validate a synthetic subscription-billing database for integrity, reconciliation, business rules and data quality, with tests that prove each check catches exactly the defects it should.">
+  <meta name="twitter:image" content="https://3mmario.github.io/assets/img/og.png">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>
+    (function () {
+      var r = document.documentElement;
+      r.className = r.className.replace('no-js', 'js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Ammar Alkhatib, home">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span>Ammar Alkhatib</span>
+      </a>
+      <div class="header-actions">
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#skills">Skills</a></li>
+            <li><a href="../index.html#experience">Experience</a></li>
+            <li><a href="../index.html#projects" aria-current="true">Projects</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Breadcrumb">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><span aria-current="page">sql-data-validation</span></li>
+        </ol>
+        <p class="eyebrow">Case study · SQL data validation suite</p>
+        <h1 id="case-title">sql-data-validation</h1>
+        <p class="case-summary">Nineteen SQL checks that validate a synthetic subscription-billing database for integrity, reconciliation, business rules and data quality, with tests that prove each check catches exactly the defects it should.</p>
+        <ul class="tag-list mono">
+          <li class="tag">SQL</li>
+          <li class="tag">SQLite</li>
+          <li class="tag">CTEs</li>
+          <li class="tag">Window functions</li>
+          <li class="tag">Python</li>
+          <li class="tag">pytest</li>
+          <li class="tag">GitHub Actions</li>
+        </ul>
+        <div class="button-row">
+          <a class="button button-primary" href="https://github.com/3mmario/sql-data-validation" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg> View the code on GitHub</a>
+          <a class="button" href="../index.html#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> All projects</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-body">
+      <div class="case-layout">
+        <aside class="case-toc" aria-label="On this page">
+          <nav>
+            <p>On this page</p>
+            <ol>
+              <li><a href="#problem">The problem</a></li>
+              <li><a href="#approach">My approach</a></li>
+              <li><a href="#built">What I built</a></li>
+              <li><a href="#results">Results</a></li>
+              <li><a href="#learned">What I learned</a></li>
+            </ol>
+          </nav>
+        </aside>
+        <article class="case-content">
+        <section id="problem" aria-labelledby="problem-title">
+          <h2 id="problem-title"><span class="step">01</span> The problem</h2>
+          <p>A screen can look right while the data behind it is wrong: orphaned rows, payments booked twice, or invoice totals that no longer match their lines.</p>
+          <p>Data checks are code too, and code can be wrong. A check that never fails, or fails on good data, gives false comfort. I wanted checks that are themselves tested.</p>
+        </section>
+        <section id="approach" aria-labelledby="approach-title">
+          <h2 id="approach-title"><span class="step">02</span> My approach</h2>
+          <ul>
+            <li>Model the billing data of a fictional company (customers, plans, subscriptions, invoices, payments, usage) with a seeded, deterministic generator. All data is synthetic.</li>
+            <li>Generate two datasets: a clean one, where every check must return zero rows, and a defects one with a ledger of deliberately injected defects.</li>
+            <li>Write each check as a query that returns the offending rows, keyed by entity id, so a failure reads like a bug report.</li>
+            <li>Group the checks by risk: referential integrity, reconciliation (money must tie out between header, lines and payments), business rules and data quality.</li>
+          </ul>
+        </section>
+        <section id="built" aria-labelledby="built-title">
+          <h2 id="built-title"><span class="step">03</span> What I built</h2>
+          <ul>
+            <li><strong>19 SQL checks</strong>, one commented file each, using anti-joins, CTEs, window functions (<code>ROW_NUMBER</code>, <code>COUNT OVER</code>, <code>LAG</code>), aggregates and timezone arithmetic.</li>
+            <li><strong>Seeded data generator</strong> with a defect injector that returns exactly which rows each check should catch.</li>
+            <li><strong>pytest suite</strong> that runs every check in both modes and demands an exact match with the injected defects: no misses and no false positives.</li>
+            <li><strong>Markdown and HTML report</strong>, and a GitHub Actions workflow that runs both modes and uploads the report.</li>
+          </ul>
+        </section>
+        <section id="results" aria-labelledby="results-title">
+          <h2 id="results-title"><span class="step">04</span> Results</h2>
+          <ul>
+            <li>pytest: 45 tests passed, with the same outcome on two consecutive runs.</li>
+            <li>Clean mode: all 19 checks pass. Defects mode: 11 checks fail with exactly the injected rows, and the other 8 stay green as guards against false positives.</li>
+            <li>Default seed dataset: 250 customers, 341 subscriptions, 2,176 invoices, 1,436 payments and 13,065 usage records.</li>
+          </ul>
+        </section>
+        <section id="learned" aria-labelledby="learned-title">
+          <h2 id="learned-title"><span class="step">05</span> What I learned</h2>
+          <p>Testing the checks themselves, against a clean and a broken dataset, is what turns a pile of queries into something a team can rely on.</p>
+          <p>Timezones are a classic source of silent data defects: a usage record at 01:30 local time can land on the previous day in UTC.</p>
+        </section>
+          <div class="callout">
+            <p>Built on public practice sites and sample data only, with the sites' published demo accounts. No employer systems, data or documents are used, and every result in the repository comes from a real run.</p>
+          </div>
+
+          <nav class="pager" aria-label="More case studies">
+            <a class="prev" href="api-testing-postman.html"><span>Previous case study</span><strong>api-testing-postman</strong></a>
+            <a class="next" href="selenium-pytest-framework.html"><span>Next case study</span><strong>selenium-pytest-framework</strong></a>
+          </nav>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Ammar Alkhatib · Hand-written HTML and CSS, hosted on GitHub Pages.</p>
+      <ul class="footer-links">
+        <li><a href="../index.html#contact">Contact</a></li>
+        <li><a href="https://github.com/3mmario" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

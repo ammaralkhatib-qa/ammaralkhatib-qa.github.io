@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Playwright end-to-end framework · Ammar Alkhatib</title>
+  <meta name="description" content="End-to-end UI tests for a demo e-commerce site in Playwright and TypeScript: page objects, fixtures, clear assertions and CI reports.">
+  <meta name="author" content="Ammar Alkhatib">
+  <link rel="canonical" href="https://3mmario.github.io/projects/playwright-e2e-framework.html">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0e13" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ammar Alkhatib">
+  <meta property="og:title" content="Playwright end-to-end framework · Ammar Alkhatib">
+  <meta property="og:description" content="End-to-end UI tests for a demo e-commerce site in Playwright and TypeScript: page objects, fixtures, clear assertions and CI reports.">
+  <meta property="og:url" content="https://3mmario.github.io/projects/playwright-e2e-framework.html">
+  <meta property="og:image" content="https://3mmario.github.io/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Playwright end-to-end framework · Ammar Alkhatib">
+  <meta name="twitter:description" content="End-to-end UI tests for a demo e-commerce site in Playwright and TypeScript: page objects, fixtures, clear assertions and CI reports.">
+  <meta name="twitter:image" content="https://3mmario.github.io/assets/img/og.png">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>
+    (function () {
+      var r = document.documentElement;
+      r.className = r.className.replace('no-js', 'js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Ammar Alkhatib, home">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span>Ammar Alkhatib</span>
+      </a>
+      <div class="header-actions">
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#skills">Skills</a></li>
+            <li><a href="../index.html#experience">Experience</a></li>
+            <li><a href="../index.html#projects" aria-current="true">Projects</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Breadcrumb">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><span aria-current="page">playwright-e2e-framework</span></li>
+        </ol>
+        <p class="eyebrow">Case study · Playwright end-to-end framework</p>
+        <h1 id="case-title">playwright-e2e-framework</h1>
+        <p class="case-summary">End-to-end UI tests for a demo e-commerce site in Playwright and TypeScript: page objects, fixtures, clear assertions and CI reports.</p>
+        <ul class="tag-list mono">
+          <li class="tag">Playwright</li>
+          <li class="tag">TypeScript</li>
+          <li class="tag">Page Object Model</li>
+          <li class="tag">Fixtures</li>
+          <li class="tag">GitHub Actions</li>
+        </ul>
+        <div class="button-row">
+          <a class="button button-primary" href="https://github.com/3mmario/playwright-e2e-framework" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg> View the code on GitHub</a>
+          <a class="button" href="../index.html#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> All projects</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-body">
+      <div class="case-layout">
+        <aside class="case-toc" aria-label="On this page">
+          <nav>
+            <p>On this page</p>
+            <ol>
+              <li><a href="#problem">The problem</a></li>
+              <li><a href="#approach">My approach</a></li>
+              <li><a href="#built">What I built</a></li>
+              <li><a href="#results">Results</a></li>
+              <li><a href="#learned">What I learned</a></li>
+            </ol>
+          </nav>
+        </aside>
+        <article class="case-content">
+        <section id="problem" aria-labelledby="problem-title">
+          <h2 id="problem-title"><span class="step">01</span> The problem</h2>
+          <p>UI test suites often start fast and then decay: selectors are copied into every test, waits are added "just in case", and a red build stops meaning anything because nobody trusts it.</p>
+          <p>I wanted a small framework that shows how I would set up browser automation for a real team: readable tests, one place to change when the UI changes, and failures that explain themselves.</p>
+        </section>
+        <section id="approach" aria-labelledby="approach-title">
+          <h2 id="approach-title"><span class="step">02</span> My approach</h2>
+          <ul>
+            <li>Target <a href="https://www.saucedemo.com">saucedemo.com</a>, a public shop built for testing, including its deliberately faulty users (locked out, problem, performance glitch, error and visual users).</li>
+            <li>Start from risk: login, inventory, cart and checkout are the flows a real shop cannot afford to break, so they get the deepest coverage, including negative paths.</li>
+            <li>Use Playwright's web-first assertions and auto-waiting instead of fixed sleeps, and role- or test-id-based locators instead of brittle CSS paths.</li>
+            <li>Keep test data and credentials in one place and use only the public demo accounts the site publishes.</li>
+          </ul>
+        </section>
+        <section id="built" aria-labelledby="built-title">
+          <h2 id="built-title"><span class="step">03</span> What I built</h2>
+          <ul>
+            <li><strong>Page objects</strong> for each screen, so tests read like user journeys and selectors live in exactly one place.</li>
+            <li><strong>Custom fixtures</strong> that hand each test a ready page object or a logged-in state.</li>
+            <li><strong>Positive and negative scenarios</strong>: valid and invalid logins, the locked-out user, sorting, cart updates and checkout form validation.</li>
+            <li><strong>Debuggable failures</strong>: screenshots, videos and traces kept on failure, and an HTML report.</li>
+            <li><strong>Continuous integration</strong>: a GitHub Actions workflow runs the suite on every push and pull request and uploads the report as a build artifact.</li>
+          </ul>
+        </section>
+        <section id="results" aria-labelledby="results-title">
+          <h2 id="results-title"><span class="step">04</span> Results</h2>
+          <ul>
+            <li>A suite that runs headless in CI and locally with one command, and a report that shows which step failed and why.</li>
+            <li>Tests that read as plain user stories, so a reviewer can see what is covered without opening a page object.</li>
+          </ul>
+        </section>
+        <section id="learned" aria-labelledby="learned-title">
+          <h2 id="learned-title"><span class="step">05</span> What I learned</h2>
+          <p>Most flakiness is a design problem, not a tool problem. Web-first assertions removed the need for any manual wait.</p>
+          <p>A deliberately broken user is a gift: it shows whether a test really checks the outcome or only that a click happened.</p>
+        </section>
+          <div class="callout">
+            <p>Built on public practice sites and sample data only, with the sites' published demo accounts. No employer systems, data or documents are used, and every result in the repository comes from a real run.</p>
+          </div>
+
+          <nav class="pager" aria-label="More case studies">
+            <a class="prev" href="ai-assisted-test-design.html"><span>Previous case study</span><strong>ai-assisted-test-design</strong></a>
+            <a class="next" href="manual-testing-case-study.html"><span>Next case study</span><strong>manual-testing-case-study</strong></a>
+          </nav>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Ammar Alkhatib · Hand-written HTML and CSS, hosted on GitHub Pages.</p>
+      <ul class="footer-links">
+        <li><a href="../index.html#contact">Contact</a></li>
+        <li><a href="https://github.com/3mmario" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
